@@ -149,7 +149,7 @@ class Smart_Custom_Fields_Field_Datepicker extends Smart_Custom_Fields_Field_Bas
 					<?php
 					printf(
 						// Translators: %1$s: <a>, %2$s: </a>
-						esc_html__( 'Prease see %1$sdateFormat%1$s', 'smart-custom-fields' ),
+						esc_html__( 'Please see %1$sdateFormat%2$s', 'smart-custom-fields' ),
 						'<a href="http://api.jqueryui.com/datepicker/#option-dateFormat" target="_blank">',
 						'</a>'
 					);
@@ -170,7 +170,7 @@ class Smart_Custom_Fields_Field_Datepicker extends Smart_Custom_Fields_Field_Bas
 					<?php
 					printf(
 						// Translators: %1$s: <a>, %2$s: </a>
-						esc_html__( 'Prease see %1$smaxData%2$s', 'smart-custom-fields' ),
+						esc_html__( 'Please see %1$smaxDate%2$s', 'smart-custom-fields' ),
 						'<a href="http://api.jqueryui.com/datepicker/#option-maxDate" target="_blank">',
 						'</a>'
 					);
@@ -191,7 +191,7 @@ class Smart_Custom_Fields_Field_Datepicker extends Smart_Custom_Fields_Field_Bas
 					<?php
 					printf(
 						// Translators: %1$s: <a>, %2$s: </a>
-						esc_html__( 'Prease see %1$sminData%2$s', 'smart-custom-fields' ),
+						esc_html__( 'Please see %1$sminDate%2$s', 'smart-custom-fields' ),
 						'<a href="http://api.jqueryui.com/datepicker/#option-minDate" target="_blank">',
 						'</a>'
 					);
